@@ -105,11 +105,6 @@ OPCODE: 011XX
 - CMPI
 - C2I
 
-[^1]: To be implemented
-</br>
-[^2]: To be changed
-</br>
-[^3]: To be removed
 
 ## Running the CPU
 The project requires the Digital logic simulator to be installed
@@ -121,3 +116,10 @@ The CPU.dig and CPU_TEST.dig files both contain the same architecture. Th former
 - [ ] Add `CALL` and `RET`. `CALL` should save the return address on the stack, and `RET` should restore it to the `PC`.
 - [ ] Replace the dedicated `NOP` instruction with `ADDI R0, 0` (since `R0` is hardwired to zero, this instruction has no effect, exactly like `NOP`).
 - [ ] Split and rename the memory instructions into `LDR` / `LDI` and `STR` / `STI`, distinguishing register-based addresses from immediate addresses.
+
+
+[^1]: To be implemented
+
+[^2]: To be changed
+
+[^3]: To be removed
