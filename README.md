@@ -3,6 +3,8 @@ A small custom 16-bit CPU designed and built in Digital. The CPU uses a basic Vo
 
 The design is currently work in progress: most of the arithmetic, logical and basic control flow operation have been implemented. Memory access instruction and the stack are still being developed.
 
+![Alt text](./images/circuit.png)
+
 ## Architecture
 
 | Component | Design |
