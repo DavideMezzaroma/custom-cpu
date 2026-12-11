@@ -34,7 +34,7 @@
           <int>16</int>
         </entry>
       </elementAttributes>
-      <pos x="600" y="1200"/>
+      <pos x="600" y="1160"/>
     </visualElement>
     <visualElement>
       <elementName>In</elementName>
@@ -562,6 +562,10 @@
       <p2 x="1900" y="2440"/>
     </wire>
     <wire>
+      <p1 x="600" y="1160"/>
+      <p2 x="820" y="1160"/>
+    </wire>
+    <wire>
       <p1 x="820" y="1420"/>
       <p2 x="1020" y="1420"/>
     </wire>
@@ -688,10 +692,6 @@
     <wire>
       <p1 x="1760" y="1840"/>
       <p2 x="1820" y="1840"/>
-    </wire>
-    <wire>
-      <p1 x="600" y="1200"/>
-      <p2 x="820" y="1200"/>
     </wire>
     <wire>
       <p1 x="860" y="2100"/>
@@ -1114,7 +1114,7 @@
       <p2 x="1840" y="3060"/>
     </wire>
     <wire>
-      <p1 x="820" y="1200"/>
+      <p1 x="820" y="1160"/>
       <p2 x="820" y="1300"/>
     </wire>
     <wire>
