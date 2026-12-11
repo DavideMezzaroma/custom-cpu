@@ -74,10 +74,12 @@ OPCODE: 11111 - FUNCT: 011XX
 - C2
 
 OPCODE: 10XXX
-- JMP 011
-- JE  100
-- JLT 101
-- HLT 110
+- PUSH 001
+- POP  010
+- JMP  011
+- JE   100
+- JLT  101
+- HLT  110
 
 ### Immediate instructions
 
@@ -109,7 +111,3 @@ OPCODE: 011XX
 The project requires the Digital logic simulator to be installed
 
 The CPU.dig and CPU_TEST.dig files both contain the same architecture. Th former comes with programmable ROM (a .hex file can be imported and interpreted as instructions for the CPU), while the latter has direct input on the instruction that need to be inserted by hand (used mostly for testing and not running a program).
-
-## TODO
-- [ ] Add `PUSH` and `POP`, together with a dedicated stack pointer and stack handling.
-- [ ] Add `CALL` and `RET`. `CALL` should save the return address on the stack, and `RET` should restore it to the `PC`.
