@@ -537,14 +537,14 @@
       <pos x="1020" y="1640"/>
     </visualElement>
     <visualElement>
-      <elementName>CU.dig</elementName>
-      <elementAttributes/>
-      <pos x="500" y="1460"/>
-    </visualElement>
-    <visualElement>
       <elementName>ALU.dig</elementName>
       <elementAttributes/>
       <pos x="800" y="1760"/>
+    </visualElement>
+    <visualElement>
+      <elementName>CU.dig</elementName>
+      <elementAttributes/>
+      <pos x="500" y="1460"/>
     </visualElement>
   </visualElements>
   <wires>

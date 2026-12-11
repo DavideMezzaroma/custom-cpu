@@ -58,8 +58,8 @@ OPCODE: 11111 - FUNCT: 000XX
 
 OPCODE: 11111 - FUNCT: 001XX
 - MOV
-- LDR [^1]
-- STR [^1]
+- LDR
+- STR
 
 OPCODE: 11111 - FUNCT: 010XX
 - AND
@@ -74,13 +74,10 @@ OPCODE: 11111 - FUNCT: 011XX
 - C2
 
 OPCODE: 10XXX
-- LDI 001 [^2]
-- STI 010 [^2]
 - JMP 011
 - JE  100
 - JLT 101
 - HLT 110
-- NOP 111 [^3]
 
 ### Immediate instructions
 
@@ -92,8 +89,8 @@ OPCODE: 000XX
 
 OPCODE: 001XX
 - MOVI
-- LDI [^1]
-- STI [^1]
+- LDI
+- STI
 
 OPCODE: 010XX
 - ANDI
@@ -116,12 +113,3 @@ The CPU.dig and CPU_TEST.dig files both contain the same architecture. Th former
 ## TODO
 - [ ] Add `PUSH` and `POP`, together with a dedicated stack pointer and stack handling.
 - [ ] Add `CALL` and `RET`. `CALL` should save the return address on the stack, and `RET` should restore it to the `PC`.
-- [ ] Replace the dedicated `NOP` instruction with `ADDI R0, 0` (since `R0` is hardwired to zero, this instruction has no effect, exactly like `NOP`).
-- [ ] Split and rename the memory instructions into `LDR` / `LDI` and `STR` / `STI`, distinguishing register-based addresses from immediate addresses.
-
-
-[^1]: To be implemented
-
-[^2]: To be changed
-
-[^3]: To be removed
